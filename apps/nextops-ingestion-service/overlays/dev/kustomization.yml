@@ -5,4 +5,4 @@ resources:
   - ../../base
 images:
   - name: nextpsacr.azurecr.io/nextops-ingestion-service
-    newTag: initial
+    newTag: 8c2ab8e3e54f25dbbba176a5ca3e5ee2d75935bf
