@@ -5,4 +5,4 @@ resources:
   - ../../base
 images:
   - name: nextpsacr.azurecr.io/nextops-ui
-    newTag: initial
+    newTag: bb047032b4d91c6d04e7bf45349deda59e33275d
