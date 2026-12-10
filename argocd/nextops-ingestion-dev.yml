@@ -8,7 +8,7 @@ spec:
   source:
     repoURL: https://github.com/AzureDevOpsHub/nextops-gitops.git
     targetRevision: main
-    path: apps/nextops-ingestion/overlays/dev
+    path: apps/nextops-ingestion-service/overlays/dev
   destination:
     server: https://kubernetes.default.svc
     namespace: dev
