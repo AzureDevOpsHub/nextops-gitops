@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nextops-ingestion-service
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: nextops-ingestion-service
+  template:
+    metadata:
+      labels:
+        app: nextops-ingestion-service
+    spec:
+      containers:
+        - name: nextops-ingestion-service
+          image: nextpsacr.azurecr.io/nextops-ingestion-service:latest
+          ports:
+            - containerPort: 8080
